@@ -1,53 +1,9 @@
 {
   "username": "remyShift",
-  "from": "2025-11-23",
-  "to": "2026-11-28",
-  "total": 3800,
+  "from": "2025-11-30",
+  "to": "2026-11-29",
+  "total": 3782,
   "weeks": [
-    [
-      {
-        "date": "2025-11-23",
-        "weekday": 0,
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "weekday": 1,
-        "level": 1,
-        "count": 5
-      },
-      {
-        "date": "2025-11-25",
-        "weekday": 2,
-        "level": 1,
-        "count": 2
-      },
-      {
-        "date": "2025-11-26",
-        "weekday": 3,
-        "level": 1,
-        "count": 3
-      },
-      {
-        "date": "2025-11-27",
-        "weekday": 4,
-        "level": 1,
-        "count": 4
-      },
-      {
-        "date": "2025-11-28",
-        "weekday": 5,
-        "level": 1,
-        "count": 3
-      },
-      {
-        "date": "2025-11-29",
-        "weekday": 6,
-        "level": 1,
-        "count": 1
-      }
-    ],
     [
       {
         "date": "2025-11-30",
@@ -2332,6 +2288,14 @@
       {
         "date": "2026-11-28",
         "weekday": 6,
+        "level": 0,
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
+        "weekday": 0,
         "level": 0,
         "count": 0
       }
