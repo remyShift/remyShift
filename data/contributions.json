@@ -1,8 +1,8 @@
 {
   "username": "remyShift",
   "from": "2025-12-21",
-  "to": "2026-12-24",
-  "total": 5508,
+  "to": "2026-12-25",
+  "total": 5577,
   "weeks": [
     [
       {
@@ -2320,8 +2320,14 @@
       {
         "date": "2026-12-24",
         "weekday": 4,
+        "level": 2,
+        "count": 56
+      },
+      {
+        "date": "2026-12-25",
+        "weekday": 5,
         "level": 1,
-        "count": 10
+        "count": 23
       }
     ]
   ]
